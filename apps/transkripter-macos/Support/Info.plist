@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Transkripter</string>
+	<key>CFBundleDisplayName</key><string>Transkripter</string>
+	<key>CFBundleExecutable</key><string>Transkripter</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleIdentifier</key><string>de.miga.transkripter</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>0.1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleDevelopmentRegion</key><string>de</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>LSMinimumSystemVersion</key><string>26.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSMicrophoneUsageDescription</key><string>Transkripter nimmt deine Stimme in Meetings auf.</string>
+	<key>NSAudioCaptureUsageDescription</key><string>Transkripter nimmt den Ton der anderen Teilnehmer auf.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key><string>Transkripter liest den laufenden Termin, um das Meeting zuzuordnen.</string>
+	<key>NSSpeechRecognitionUsageDescription</key><string>Transkripter transkribiert Meetings lokal mit Apple Speech.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Transkripter liest die Adresse des aktiven Browser-Tabs, um Google Meet zu erkennen.</string>
+</dict>
+</plist>
